@@ -1,0 +1,8 @@
+.filter {
+  margin: 20px;
+}
+
+.filter input {
+  padding: 8px;
+  width: 300px;
+}
