@@ -1,15 +1,17 @@
-import Filter from "./components/Filter";
-import UserList from "./components/UserList";
-import "./App.css";
+import { Provider } from "react-redux";
+import store from "./redux/store";
+import User from "./components/User";
+import UserForm from "./components/UserForm";
 
-const App = () => {
+function App() {
   return (
-    <div className="app">
-      <h1>User filtering</h1>
-      <Filter />
-      <UserList />
-    </div>
+    <Provider store={store}>
+      <div style={{ padding: "20px" }}>
+        <User />
+        <UserForm />
+      </div>
+    </Provider>
   );
-};
+}
 
 export default App;

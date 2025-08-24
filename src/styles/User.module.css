@@ -1,0 +1,16 @@
+.userContainer {
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.userTitle {
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.userInfo {
+  font-size: 1.2rem;
+  color: #555;
+}
